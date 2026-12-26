@@ -1,0 +1,157 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background-color: #f4f6f8;
+  color: #222;
+  padding: 30px 16px;
+}
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  background-color: #fff;
+  border-radius: 12px;
+  padding: 24px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.app-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 22px;
+}
+
+.theme-btn,
+.clear-btn,
+.add-btn {
+  border: none;
+  border-radius: 8px;
+  padding: 10px 16px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.theme-btn {
+  background-color: #e4e4ea;
+  color: #222;
+}
+
+.add-btn {
+  background-color: #2563eb;
+  color: #fff;
+}
+
+.clear-btn {
+  background-color: #f94518;
+  color: #fff;
+  margin-top: 20px;
+  width: 100%;
+}
+
+.expense-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.expense-form input,
+.expense-form select,
+.filter-box select {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+  background-color: #fff;
+  color: #222;
+}
+
+.expense-form input {
+  flex: 1 1 140px;
+}
+
+.summary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin: 20px 0 10px;
+}
+
+.total {
+  font-weight: 700;
+  font-size: 18px;
+}
+
+.filter-box {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.expense-list {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+/* the li you build in JS: give it class "expense-item" */
+.expense-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  background-color: #f4f6f8;
+  padding: 12px 14px;
+  border-radius: 8px;
+}
+
+/* the delete button you build in JS: give it class "delete-btn" */
+.delete-btn {
+  background-color: #f94518;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 12px;
+  cursor: pointer;
+}
+
+.hidden { display: none; }
+
+/* dark mode: toggle class "dark" on the body */
+body.dark {
+  background-color: #14161a;
+  color: #eee;
+}
+
+body.dark .app {
+  background-color: #1f2228;
+}
+
+body.dark .expense-item {
+  background-color: #2b2f37;
+}
+
+body.dark .expense-form input,
+body.dark .expense-form select,
+body.dark .filter-box select {
+  background-color: #2b2f37;
+  color: #eee;
+  border-color: #444;
+}
+
+body.dark .theme-btn {
+  background-color: #3a3f4a;
+  color: #eee;
+}
